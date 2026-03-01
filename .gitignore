@@ -1,0 +1,5 @@
+builddir/
+subprojects/imgui-*/
+subprojects/cpp-httplib-*/
+subprojects/glfw-*/
+subprojects/packagecache/
